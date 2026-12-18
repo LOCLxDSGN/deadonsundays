@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Tour | Dead On Sundays</title>
+
+    <link href="styles.css" rel="stylesheet" type="text/css">
+
+  </head>
+
+  <body>
+    <div id="containerEvents">
+
+<!--HEADER-->
+
+      <header>
+        <h1>
+          <a href="index.html">
+            <img src="images/logo.svg" width="350" alt="dead on sundays logo">
+          </a>
+        </h1>
+
+        <nav id="navHeader">
+          <ul>
+            <li><a href="events.html">Tour</a></li>
+            <li><a href="shop.html">Merch</a></li>
+          </ul>
+        </nav>
+      </header>
+
+<!--SECTION: ALBUM INFO-->
+
+      <main id="mainEvents">
+        <div id="fullBleed">
+          <img src="images/fullbleed-concert.jpg" style="width: 100%; height: auto;" alt="crowd facing stage witht their arms in the air">
+        </div>
+
+        <div id="tourInfo">
+          <h2>The Kids Are All Wrong</h2>
+
+          <p>Dead on Sundays are taking the rebellion on the road with <em>The Kids Are All Wrong.</em>
+            <br>
+            Grab your tickets, turn up the volume, and join the chaos!!</p>
+        </div>
+
+<!--SECTION: TOUR COUNTDOWN-->
+
+        <div class="tourCountdown">
+          <h3>The Tour Begins In:</h3>
+          
+          <p id="countdown">
+            25d 16h 41m 06s
+          </p>
+        </div>
+
+
+<!--SECTION: TOUR DATES-->
+
+        <section id="tourDates">
+          <h4>Tour Dates</h4>
+          <article class="event">
+
+            <img src="images/venues1.jpg" alt="Stadium name">
+
+            <div class="eventInfo">
+              <h3>Scotiabank Arena • January 12, 2027 8:00pm</h3>
+
+              <p>40 Bay Street, Toronto, ON, Canada</p>
+
+              <a href="#">
+                View Details
+              </a>
+            </div>
+
+            <a class="ticketButton" href="#eventSignup">
+              Presale
+            </a>
+          </article>
+
+          <article class="event">
+            <img src="images/venues2.jpg" alt="Stadium name">
+
+            <div class="eventInfo">
+              <h3>Bell Centre • January 15, 2027 8:00pm</h3>
+
+              <p>1909 Avenue des Canadiens-de-Montréal, Montréal, QC, Canada</p>
+
+              <a href="#">
+                View Details
+              </a>
+            </div>
+
+            <a class="ticketButton" href="#eventSignup">
+              Presale
+            </a>
+          </article>
+
+          <article class="event">
+            <img src="images/venues3.jpg" alt="Stadium name">
+
+            <div class="eventInfo">
+              <h3>TD Garden • January 18, 2027 8:00pm</h3>
+
+              <p>100 Legends Way, Boston, MA, USA</p>
+
+              <a href="#">
+                View Details
+              </a>
+            </div>
+
+            <a class="ticketButton" href="#eventSignup">
+              Presale
+            </a>
+          </article>
+
+          <article class="event">
+            <img src="images/venues4.jpg" alt="Stadium name">
+
+            <div class="eventInfo">
+              <h3>Barclays Center • January 20, 2027 8:00pm</h3>
+
+              <p>620 Atlantic Avenue, Brooklyn, NY, USA</p>
+
+              <a href="#">
+                View Details
+              </a>
+            </div>
+
+            <a class="ticketButton" href="#eventSignup">
+              Presale
+            </a>
+          </article>
+        </section>
+
+
+<!--SECTION: PRESALE FORM-->
+<div id="eventSignup">
+          <h4>Sign-up for Presale</h4>
+          
+          <form method="post" action="index.html">
+            <fieldset>
+
+              <label>
+                Full Name
+                <input type="text" name="name">
+              </label>
+
+              <p>
+                <label>
+                  Email
+                  <input type="text" name="email">
+                </label>
+              </p>
+
+              <label>
+                  Phone Number
+                  <input type="text" name="phone">
+                </label>
+
+             <p>
+                Preferred Contact Method
+              </p>
+
+              <label>
+                Email
+                <input type="radio" name="shippingmethod" value="Prepaid & Charge">
+              </label>
+
+              <label>
+                Text Message
+                <input type="radio" name="shippingmethod" value="Collect Shiping">
+              </label>
+
+              <p>
+                <input type="submit" value="Submit Order">
+              </p>
+            </fieldset>
+          </form>
+        </div>
+
+
+<!--SECTION: CTA BUTTONS-->
+
+        <div class="buttonsCTA">
+          <p>
+            <a href="shop.html">
+              Wear the Rebellion
+            </a>
+          </p>
+        </div>
+      </main>
+
+
+<!--FOOTER-->
+
+      <footer>
+        <div id="column1">
+          <a id="footerLogo" href="index.html">
+            <img src="images/logostacked.svg" width="150" alt="dead on sundays logo">
+          </a>
+        </div>
+
+        <div id="column2">
+          <nav id="navFooter">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="events.html">Tour</a></li>
+              <li><a href="shop.html">Merch</a></li>
+            </ul>
+          </nav>
+
+          <h2>
+            Follow the Band
+          </h2>
+
+          <a href="https://www.instagram.com" target="_blank">
+            <img class="socials"  src="images/icon-instagram.svg" width="25" alt="follow us on instagram">
+          </a>
+
+          <a href="https://www.facebook.com" target="_blank">
+            <img class="socials" src="images/icon-facebook.svg" width="25" alt="follow us on facebook">
+          </a>
+          </div>
+
+         <p id="copy">
+          &copy; Copyright Dead On Sundays 2026.
+        </p>
+      </footer>
+
+     </div>
+  </body>
+</html>
+

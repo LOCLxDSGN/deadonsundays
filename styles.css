@@ -1,0 +1,492 @@
+/* BRAND COLOURS: 
+black #161616, 
+cream #e8e2d8, 
+yellow #e8d03e, 
+red #b02125 */
+
+@import url("https://use.typekit.net/xbv7ykq.css");
+
+
+
+
+/*=== HEADER - GENERAL STYLING ===*/
+header {
+  grid-column: span 3;
+}
+
+header {
+  position: relative;
+  padding: 40px;
+}
+
+header h1 {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0;
+}
+
+#navHeader ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-family: "wordy-diva", "Segoe Print", "Bradley Hand", cursive;
+  font-size: 1.5em;
+}
+
+#navHeader a:link {
+  display: block;
+  padding: 3px 10px;
+  text-decoration: none;
+  color: #e8e8e8;
+}
+
+#navHeader a:visited {
+  color: #e8e8e8;
+}
+
+#navHeader a:hover {
+  color: #e8d03e;
+}
+
+
+
+/*=== BODY - GENERAL STYLING ===*/
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  background: #161616;
+  color: #e8e8e8;
+  font-family: "lexend-deca", 'Trebuchet MS', Arial, sans-serif;
+}
+
+#mainIndex {
+  grid-column: span 3;
+  grid-row: span 6;
+}
+
+#mainEvents {
+  grid-column: span 1;
+  grid-row: span 7;
+}
+
+#mainShop {
+  grid-column: span 3;
+  grid-row: span 5;
+}
+
+
+
+/*=== FOOTER - GENERAL STYLING ===*/
+footer {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  padding: 40px 40px 15px;
+  row-gap: 100px;
+}
+
+footer h2 {
+  font-family: "lexend-deca", 'Trebuchet MS', Arial, sans-serif;
+  font-size: 1em;
+}
+
+#column1 {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+#column2 {
+  grid-column: 2;
+  grid-row: 1;
+  text-align: right;
+}
+
+.socials {
+  padding: 0 10px;
+}
+
+#copy {
+  grid-column: span 2;
+  grid-row: 2;
+  text-align: center;
+  font-size: 0.8em;
+  margin: 0;
+}
+
+#navFooter ul {
+  display: flex;
+  justify-content: flex-end;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  gap: 10px;
+}
+
+#navFooter a {
+  text-decoration: none;
+  text-transform: uppercase;
+  color: #e8e2d8;
+}
+
+#navFooter a:hover {
+  color: #e8d03e;
+}
+
+#navFooter li:not(:last-child)::after {
+  content: "•";
+  margin-left: 10px;
+}
+
+
+
+/*=== TEXT - GENERAL STYLING ===*/
+h2 {
+  font-family: "wordy-diva", "Segoe Print", "Bradley Hand", cursive;
+  font-size: 2.5em;
+}
+
+p {
+  font-family: "lexend-deca", 'Trebuchet MS', Arial, sans-serif;
+  font-weight: 300;
+}
+
+
+
+/*=== ALL PAGES - GRID SET UP ===*/
+#containerIndex {
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  grid-template-rows: 120px 300px 500px 200px 200px 200px;
+}
+
+#containerEvents {
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: auto;
+  grid-template-rows: 120px 600px 100px 400px auto 200px 200px;
+}
+
+#containerShop {
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  grid-template-rows: 120px 300px auto 200px 200px;
+}
+
+
+
+/*=== TOUR COUNTDOWN - SECTION STYLING ===*/
+.tourCountdown {
+  text-align: center;
+  padding: 100px 0 60px;
+  color: #e8e2d8;
+}
+
+.tourCountdown h3 {
+  font-size: 1.25em;
+  font-weight: 700;
+  margin: 0 0 30px;
+}
+
+#countdown {
+  font-family: "agency-fb-condensed", "Arial Narrow", "Roboto Condensed", Impact, sans-serif;
+  font-size: 7em;
+  font-weight: 900;
+  margin: 0;
+}
+
+
+
+/*=== CTA BUTTONS - SECTION STYLING ===*/
+.buttonsCTA {
+  grid-column: 1/-1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  padding: 100px 0;
+}
+
+.buttonsCTA p {
+  margin: 0;
+}
+
+.buttonsCTA a {
+  display: block;
+  width: 180px;
+  padding: 10px 15px;
+  border: 1px solid #e8e2d8;
+  color: #e8e2d8;
+  text-decoration: none;
+  text-align: center;
+  font-weight: 600;
+}
+
+.buttonsCTA a:hover {
+  background-color: #e8d03e;
+  border-color: #e8d03e;
+  color: #161616;
+}
+
+
+
+/*=== INDEX PAGE - SECTION STYLING ===*/
+#albumInfo {
+  display: grid;
+  grid-template-columns: 20% 60% 20%;
+  grid-template-rows: auto auto;
+  align-items: center;
+  text-align: center;
+}
+
+#tracklist {
+  display: grid;
+  grid-column: span 3;
+  grid-template-rows: repeat(5, auto);
+  grid-auto-flow: column;
+  justify-content: center;
+  column-gap: 100px;
+  row-gap: 15px;
+  text-align: left;
+  margin: 40px auto 0;
+  padding: 0;
+  list-style-position: inside;
+}
+
+#albumCover {
+  grid-column: span 3;
+  grid-row: 1;
+  width: 60%;
+  justify-self: center;
+}
+
+#rockstar {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+#albumText {
+  grid-column: 2;
+  grid-row: 2;
+  padding: 30px;
+}
+
+#cigaretteHand {
+  grid-column: 3;
+  grid-row: 2;
+}
+
+
+
+
+/*=== EVENTS PAGE - SECTION STYLING ===*/
+/*=== TOUR DATES ===*/
+#tourInfo {
+  grid-column: span 3;
+  text-align: center;
+  padding: 100px 0 0;
+}
+
+#tourDates {
+  display: grid;
+  row-gap: 90px;
+  padding: 40px;
+  color: #e8e2d8;
+}
+
+.event {
+  display: grid;
+  grid-template-columns: 200px 1fr auto;
+  column-gap: 25px;
+  align-items: start;
+}
+
+.event img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.eventInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 100%;
+}
+
+.eventInfo h3 {
+  font-size: 1.4em;
+  margin: 15px 0 10px;
+}
+
+.eventInfo p {
+  font-size: 1em;
+  margin: 0;
+}
+
+.eventInfo a {
+  color: #e8e2d8;
+  font-size: 0.9em;
+  margin-top: auto;
+  margin-bottom: 20px;
+}
+
+.eventInfo a:hover {
+  color: #e8d03e;
+}
+
+.ticketButton {
+  display: block;
+  padding: 10px 20px;
+  border: 1px solid #e8e2d8;
+  color: #e8e2d8;
+  text-decoration: none;
+  text-align: center;
+  font-size: 1em;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.ticketButton:hover {
+  background-color: #e8d03e;
+  border-color: #e8d03e;
+  color: #161616;
+}
+
+/*=== PRESALE FORM ===*/
+form {
+  padding: 0px 60px 60px 60px;
+}
+
+#eventSignup h4 {
+  text-align: center;
+  font-size: 1.5em;
+}
+
+#eventSignup {
+  color: #e8e8e8;
+  padding: 30px;
+}
+
+#eventSignup label {
+  display: flex;
+  flex-direction: column;
+}
+
+#eventSignup textarea,
+#eventSignup input[type="text"] {
+  background: transparent;
+  border: 1px solid #e8e8e8;
+  color: #e8e8e8;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+
+}
+
+#eventSignup textarea:hover,
+#eventSignup input[type="text"]:hover {
+  background: rgba(246, 246, 246, 0.2);
+}
+
+#eventSignup label:has(input[type="radio"]) {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+}
+
+#eventSignup input[type="submit"] {
+  font-family: "lexend-deca", 'Trebuchet MS', Arial, sans-serif;
+  font-weight: 600;
+  font-size: 1em;
+  background: #161616;
+  border: 1px solid #e8e2d8;
+  color: #e8e2d8;
+  display: block;
+  margin: 0 auto;
+  padding: 10px 30px;
+  cursor: pointer;
+}
+
+#eventSignup input[type="submit"]:hover {
+  background: #e8d03e;
+  color: #161616;
+  border: none;
+}
+
+
+
+/*=== SHOP PAGE - SECTION STYLING ===*/
+#merchHeading {
+  grid-column: span 3;
+  text-align: center;
+  padding: 100px 0;
+}
+
+#merchHeading h2 {
+  margin: 0 0 20px;
+}
+
+#merchHeading h3 {
+  font-size: 1.3em;
+  font-weight: 700;
+  margin: 0;
+}
+
+#merchProducts h4 {
+  grid-column: 1 / -1;
+  text-align: left;
+  margin: 0 0 -90px;
+}
+
+#merchProducts {
+  display: grid;
+  grid-column: span 3;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 50px;
+  row-gap: 120px;
+  padding: 40px 50px 60px;
+  color: #e8e2d8;
+}
+
+.product {
+  text-align: left;
+}
+
+.product img {
+  display: block;
+  width: 100%;
+}
+
+.product h3 {
+  font-size: 1em;
+  margin: 10px 0 5px;
+}
+
+.product p {
+  margin: 0 0 30px;
+}
+
+.cartButton {
+  display: inline-block;
+  padding: 8px 20px;
+  border: 1px solid #e8e2d8;
+  color: #e8e2d8;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.8em;
+}
+
+.cartButton:hover {
+  background-color: #e8d03e;
+  border-color: #e8d03e;
+  color: #161616;
+}
